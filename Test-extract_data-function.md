@@ -1,6 +1,10 @@
 ____
 ## Temperature data
+Install interdecisdata R package
 
+```{r interdecis, echo=TRUE, message=FALSE, warning=FALSE, paged.print=FALSE}
+install.packages("interdecisdata", repos = "193.26.129.60", type = "source")
+```
 Load EOBS air temperature dataset
 
 ```{r t_eobs, echo=TRUE, message=FALSE, warning=FALSE, paged.print=FALSE}
