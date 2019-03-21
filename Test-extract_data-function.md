@@ -8,11 +8,8 @@ install.packages("http://193.26.129.60/anm_maps/interdecisdata_0.0.001.tar.gz", 
 Load EOBS air temperature dataset
 
 ```{r t_eobs, echo=TRUE, message=FALSE, warning=FALSE, paged.print=FALSE}
-
 tavg.eobs <- raster::stack(system.file("eobs/tg_ens_mean_0.1deg_reg_2004-2005_v19.0e.nc", package = "interdecisdata"))
-
 ```
-
 Load MERA 2m air temperature dataset
 
 ```{r t_mera, echo=TRUE, fig.height=4, fig.width=8, message=FALSE, warning=FALSE, paged.print=FALSE}
@@ -28,7 +25,4 @@ point <- cbind(-8, 52)
 
 tavg.eobs.co <- extract_data(tavg.eobs, point)
 tavg.mera.co <- extract_data(tavg.mera, point)
-
-
-
 ```
