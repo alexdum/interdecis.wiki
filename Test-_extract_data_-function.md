@@ -1,5 +1,5 @@
 ____
-## Temperature data
+## Air temperature data
 Install interdecisdata R package
 
 ```{r interdecis, echo=TRUE, message=FALSE, warning=FALSE, paged.print=FALSE}
