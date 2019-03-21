@@ -20,7 +20,7 @@ Extract reanalysis data to point locations (lonlat coordinates):
 
 ```{r t_eobs, echo=TRUE, message=FALSE, warning=FALSE, paged.print=FALSE}
 library(interdecis)
-point <- cbind(-8, 52)
+point <- cbind(lon = -8, lat = 52)
 
 tavg.eobs.co <- extract_data(tavg.eobs, point)
 tavg.mera.co <- extract_data(tavg.mera, point)
