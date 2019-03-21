@@ -3,7 +3,7 @@ ____
 Install interdecisdata R package
 
 ```{r interdecis, echo=TRUE, message=FALSE, warning=FALSE, paged.print=FALSE}
-install.packages("interdecisdata", repos = "193.26.129.60", type = "source")
+install.packages("http://193.26.129.60/anm_maps/interdecisdata_0.0.001.tar.gz", repos = NULL, type = "source")
 ```
 Load EOBS air temperature dataset
 
