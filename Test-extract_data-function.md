@@ -16,7 +16,6 @@ Load MERA 2m air temperature dataset
 tavg.mera <- raster::stack(system.file("mera/mera_t2m_daily_2004_2005.nc", package = "interdecisdata"))
 raster::plot(tavg.mera[[1:2]])
 ```
-
 Extract renalysis data to point locations
 
 ```{r t_eobs, echo=TRUE, message=FALSE, warning=FALSE, paged.print=FALSE}
