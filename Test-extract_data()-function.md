@@ -18,10 +18,10 @@ raster::plot(tavg.mera[[1:2]])
 ```
 Extract reanalysis data to point locations (lonlat coordinates):
 
-```{r t_eobs, echo=TRUE, message=FALSE, warning=FALSE, paged.print=FALSE}
+```{r ext_eobs, echo=TRUE, message=FALSE, warning=FALSE, paged.print=FALSE}
 library(interdecis)
 point <- cbind(lon = -8, lat = 52)
-
-tavg.eobs.co <- extract_data(tavg.eobs, point)
-tavg.mera.co <- extract_data(tavg.mera, point)
+tavg.eobs.co <- extract_data(tavg.eobs, point, date1 = "2004-01-01", date2 = "2005-12-31")
+tavg.mera.co <- extract_data(tavg.mera, point, date1 = "2004-01-01", date2 = "2005-12-31")
+tavg.cordex.co <- extract_data(tavg.cordex, point, date1 = "2004-01-01", date2 = "2005-12-31")
 ```
