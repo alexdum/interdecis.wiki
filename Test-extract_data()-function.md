@@ -1,6 +1,6 @@
 ____
 ## Air temperature data
-As an example, we will use air temperature data available (E-OBS, MERA) from package interdecisdata; this package can be installed with:
+As an example, we will use air temperature data available (E-OBS, MERA) from package _interdecisdata_; this package can be installed with:
 
 ```{r interdecis, echo=TRUE, message=FALSE, warning=FALSE, paged.print=FALSE}
 install.packages("http://193.26.129.60/anm_maps/interdecisdata_0.0.001.tar.gz", repos = NULL, type = "source")
